@@ -1,4 +1,4 @@
-#1Protocol messaging
+#1Protocol messaging# 
 xprot protocol is a stateless request / response protocol which operates between client and server. Protocol works on top of TCP protocol. Protocol will use port 8988. Xprot client connects to the server and server accept client connection. when server has received the request message and send response the connection will be terminated by closing the connection connection won’t close until server receives message. 
 Data sending will be guaranteed by comparing amount of send data to the original data amount. Client will also send to the server length of the data that will be send from the client. Data receiving will be guaranteed by comparing received data to the pre-told data length. Receiving data from the server will also act as receiving data from the client.
 #2	Client side
